@@ -1,6 +1,6 @@
 # Hey, I'm Chirag Yaduka 👋
 
-**B.Tech CSE (AI & ML) student at UPES · Co-founder of [SOCHIKA](https://sochika.com) · I build websites and interactive 3D web experiences**
+**Founder of [NIRMAAN](https://www.nirmaan.agency) · Co-founder of [SOCHIKA](https://sochika.com) · B.Tech CSE (AI & ML) student at UPES**
 
 I'm a Computer Science student who likes building useful software, exploring artificial intelligence, and turning ideas into working applications. I also run the online side of SOCHIKA, my family's Banarasi saree business.
 
@@ -8,8 +8,8 @@ I'm a Computer Science student who likes building useful software, exploring art
 
 - 📚 Exams right now, plus one small, real commit a day
 - 🛍️ Running SOCHIKA online: website, listings, orders and messages
-- 🏨 NIRMAAN, a web design studio I'm starting for hotels and guest houses
-- 🤝 Open to internships where I can learn (SDE / frontend / ML)
+- 💻 NIRMAAN, my digital studio for websites, apps and AI systems
+- 🤝 Open to select collaborations & internships
 
 ## Featured Work
 
