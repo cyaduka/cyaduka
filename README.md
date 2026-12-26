@@ -17,7 +17,7 @@ I'm a Computer Science student who likes building useful software, exploring art
 
 My personal portfolio, built from scratch with **Next.js, TypeScript, Three.js, React Three Fiber and custom GLSL shaders**. Each project sits behind its own door you can walk through, and my story is told as a scroll-driven solar system.
 
-**[Explore the Portfolio →](https://chiragyaduka.com)** · [Source](https://github.com/cyaduka/chirag-portfolio)
+**[Explore the Portfolio →](https://chiragyaduka.com)**
 
 ## Technologies I've Worked With
 
