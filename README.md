@@ -8,7 +8,7 @@ I'm a Computer Science student who likes building useful software, exploring art
 
 - 📚 Exams right now, plus one small, real commit a day
 - 🛍️ Running SOCHIKA online: website, listings, orders and messages
-- 💻 NIRMAAN, my digital studio for websites, apps and AI systems
+- 💻 NIRMAAN, my digital studio for websites, apps and AI systems, currently focused on hospitals and pharmacies
 - 🤝 Open to select collaborations & internships
 
 ## Featured Work
